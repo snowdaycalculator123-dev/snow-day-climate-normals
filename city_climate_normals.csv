@@ -1,0 +1,13 @@
+city,region,country,station,station_distance_mi,normals_period,source,annual_snowfall_in,annual_snowfall_cm,days_snow_1in_plus,days_snow_5in_plus,days_snow_5cm_plus,days_snow_10cm_plus,days_snow_on_ground,nights_below_0F,nights_below_minus20C,winter_avg_low_F,winter_avg_high_F,winter_avg_low_C,days_max_at_or_below_32F,nights_min_below_32F,city_page_url
+Boston,Massachusetts,US,Boston Logan International Airport,3,1991-2020,NOAA NCEI U.S. Climate Normals,49,,11.1,3.1,,,,0.6,,26,39,,,92,https://snowdayspredictorr.com/states/massachusetts/boston-ma/
+Buffalo,New York,US,Buffalo,8,1991-2020,NOAA NCEI U.S. Climate Normals,95,,25.6,4.4,,,,3.5,,21,34,,49,,https://snowdayspredictorr.com/states/new-york/buffalo-ny/
+Chicago,Illinois,US,Chicago O'Hare International Airport,18,1991-2020,NOAA NCEI U.S. Climate Normals,38,,11.4,1.4,,,,6.5,,22,35,,43,,https://snowdayspredictorr.com/states/illinois/chicago-il/
+Denver,Colorado,US,Denver-Stapleton,6,1991-2020,NOAA NCEI U.S. Climate Normals,49,,15.9,1.7,,,,5,,18,47,,21,,https://snowdayspredictorr.com/states/colorado/denver-co/
+Detroit,Michigan,US,Detroit Metro Airport,16,1991-2020,NOAA NCEI U.S. Climate Normals,45,,13.6,1.7,,,,3.6,,22,35,,42,,https://snowdayspredictorr.com/states/michigan/detroit-mi/
+Minneapolis,Minnesota,US,Minneapolis/St. Paul Airport,7,1991-2020,NOAA NCEI U.S. Climate Normals,51,,14.6,2.1,,,,22.1,,12,27,,72,,https://snowdayspredictorr.com/states/minnesota/minneapolis-mn/
+Rochester,New York,US,Rochester Greater International Airport,4,1991-2020,NOAA NCEI U.S. Climate Normals,102,,29.2,3.9,,,,3.9,,21,36,,45,,https://snowdayspredictorr.com/states/new-york/rochester-ny/
+Calgary,Alberta,CA,Calgary International Airport,5,1981-2010,ECCC Canadian Climate Normals,,129,,,6.9,1.7,86,,21.7,,,-12.5,,,https://snowdayspredictorr.com/provinces/alberta/calgary-ab/
+Montreal,Quebec,CA,Montreal/St.-Hubert Airport,8,1981-2010,ECCC Canadian Climate Normals,,209,,,13.7,5.4,106,,19.4,,,-12.7,,,https://snowdayspredictorr.com/provinces/quebec/montreal-qc/
+Ottawa,Ontario,CA,Ottawa Research Station,2,1981-2010,ECCC Canadian Climate Normals,,175,,,11.7,3.7,115,,16.8,,,-12,,,https://snowdayspredictorr.com/provinces/ontario/ottawa-on/
+Toronto,Ontario,CA,Toronto,2,1981-2010,ECCC Canadian Climate Normals,,122,,,7.7,2.7,65,,1.2,,,-5.1,,,https://snowdayspredictorr.com/provinces/ontario/toronto-on/
+Winnipeg,Manitoba,CA,Winnipeg Richardson International Airport,4,1981-2010,ECCC Canadian Climate Normals,,114,,,6.1,2,128,,52,,,-19.2,,,https://snowdayspredictorr.com/provinces/manitoba/winnipeg-mb/
